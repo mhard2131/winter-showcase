@@ -178,7 +178,14 @@ body {
    ========================================================== */
 
 /* G1: Gallery grid */
-
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.tile {
+  margin: 0px;
+}
 
 /* ==========================================================
    STRETCH (only after everything above is done and pushed)
