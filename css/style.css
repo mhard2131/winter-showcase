@@ -152,13 +152,26 @@ body {
    ========================================================== */
 
 /* F1: Header layout */
-
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
 
 /* F2: Nav links */
-
+.main-nav {
+  display: flex;
+  gap: 24px;
+}
 
 /* F3: Card row */
-
+.card-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+}
 
 /* ==========================================================
    PART 3: GRID
